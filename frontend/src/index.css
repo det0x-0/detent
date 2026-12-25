@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans Variable', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+  --color-ground: #121416;
+  --color-panel: #181b1e;
+  --color-raised: #20252a;
+  --color-line: #2b3136;
+  --color-ink: #e8eaeb;
+  --color-soft: #a4adb3;
+  --color-faint: #828c93;
+  --color-accent: #58c4c9;
+  --color-pass: #4cc866;
+  --color-warn: #fbb315;
+  --color-high: #f49a6e;
+  --color-fail: #f27576;
+}
+
+:root {
+  color-scheme: dark;
+}
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+button:not(:disabled),
+[role='button'],
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+::selection {
+  background: #58c4c94d;
+}
+* {
+  scrollbar-color: #3a4248 transparent;
+  scrollbar-width: thin;
+}
+.field {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #3a4248;
+  background: var(--color-ground);
+  padding: 7px 10px;
+}
+.field::placeholder {
+  color: var(--color-faint);
+}
+.field:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -1px;
+}
+dialog::backdrop {
+  background: #0a0b0ccc;
+}
+.recharts-surface:focus,
+.recharts-wrapper *:focus {
+  outline: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

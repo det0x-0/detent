@@ -1,0 +1,11 @@
+{
+  "policy_violation": { "critical": 70, "high": 45, "medium": 25, "low": 10 },
+  "failed_check": { "critical": 60, "high": 35, "medium": 20, "low": 10 },
+  "warning": { "critical": 20, "high": 15, "medium": 10, "low": 5 },
+  "ai_finding": { "critical": 30, "high": 20, "medium": 10, "low": 4 },
+  "ai_confidence": { "high": 1.0, "medium": 0.7, "low": 0.4 },
+  "ai_total_limit": 50,
+  "tests_not_run": 5,
+  "ai_unavailable": 5,
+  "levels": { "critical": 70, "high": 45, "medium": 20, "low": 1 }
+}

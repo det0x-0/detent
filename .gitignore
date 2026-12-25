@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/store/
+data/demo_project/
+reports/*
+!reports/.gitkeep
